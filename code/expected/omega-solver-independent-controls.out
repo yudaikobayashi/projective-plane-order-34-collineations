@@ -1,0 +1,24 @@
+== fano
+RESULT M#0 solutions=1 fullcheck_ok=1 nodes: 1 1 1 ops=3 time=0.0s
+SUMMARY done=1 with_solutions=1 total_solutions=1 time=0.0s
+fano solver solutions: 1 distinct: 1 first row 1
+known solution (normalized) found by solver: True
+brute force normalized solutions: 1  equal to solver set: True
+== pg23
+RESULT M#0 solutions=3 fullcheck_ok=3 nodes: 1 1 3 3 3 ops=48 time=0.0s
+SUMMARY done=1 with_solutions=1 total_solutions=3 time=0.0s
+pg23 solver solutions: 3 distinct: 3 first row 1
+known solution (normalized) found by solver: True
+brute force normalized solutions: 3  equal to solver set: True
+== paley
+RESULT M#0 solutions=24 fullcheck_ok=24 nodes: 2 2 18 24 24 24 24 ops=6216 time=0.1s
+SUMMARY done=1 with_solutions=1 total_solutions=24 time=0.1s
+paley solver solutions: 24 distinct: 24 first row 2
+known solution (normalized) found by solver: True
+brute force normalized solutions: 24  equal to solver set: True
+== pg25
+RESULT M#0 solutions=486 fullcheck_ok=486 nodes: 1 1 18 54 162 162 486 486 486 486 486 ops=29403 time=1.9s
+SUMMARY done=1 with_solutions=1 total_solutions=486 time=1.9s
+pg25 solver solutions: 486 distinct: 486 first row 1
+known solution (normalized) found by solver: True
+brute force normalized solutions: 486  equal to solver set: True

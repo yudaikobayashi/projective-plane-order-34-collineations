@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below (attribution is required)."
+title: "Collineations of a projective plane of order 34"
+type: software
+authors:
+  - family-names: "Kobayashi"
+    given-names: "Yudai"
+    alias: "yudaikobayashi"
+abstract: "Let G be the collineation group of a projective plane of order 34. A collineation of prime order has order 3, 5, 7, 11, 17 or 31; the plane has no non-trivial perspectivity and no collineation of order 29. If 17 divides |G| then G = Z17 (also a corollary of the order-2p repository; independent proof). If 31 divides |G| then |G| is 31 or 93, and an exhaustive computer search with independently written programs and positive controls shows that there is no group Z31 x| Z3, so G = Z31. Otherwise G is a {3,5,7,11}-group with Sylow 5-, 7-, 11-subgroups of order at most 125, 7, 121 (the last elementary abelian) and 77 not dividing |G|. Tools: Lander's condition (even numbers of fixed points are excluded for 3, 11, 17, 397), counting, coprime actions, and orbit-matrix searches. Derivations and programs were mostly made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed."
+date-released: 2026-12-22
+url: "https://github.com/yudaikobayashi/projective-plane-order-34-collineations"
+repository-code: "https://github.com/yudaikobayashi/projective-plane-order-34-collineations"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+keywords:
+  - "projective plane"
+  - "order 34"
+  - "collineation group"
+  - "Sylow subgroup"
+  - "perspectivity"
+  - "orbit matrix"
+  - "exhaustive search"
+preferred-citation:
+  type: generic
+  title: "Collineations of a projective plane of order 34"
+  authors:
+    - family-names: "Kobayashi"
+      given-names: "Yudai"
+  year: 2026
+  url: "https://github.com/yudaikobayashi/projective-plane-order-34-collineations"
+  notes: "Not peer reviewed"

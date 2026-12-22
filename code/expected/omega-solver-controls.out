@@ -1,0 +1,23 @@
+PG(2,3), normalisation off
+M#0 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#1 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#2 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#3 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#4 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#5 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#6 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+M#7 pivot=0 npivot=27 halves=36 avgfilt=9.0 nodes=3186 nsol=2187
+END total=17496
+PG(2,3), normalisation on
+M#0 pivot=0 npivot=1 halves=22 avgfilt=3.0 nodes=10 nsol=3
+END total=3
+Paley 19
+M#0 pivot=0 npivot=4 halves=1539 avgfilt=0.0 nodes=0 nsol=0
+M#1 pivot=0 npivot=4 halves=1539 avgfilt=0.0 nodes=0 nsol=0
+M#2 pivot=0 npivot=4 halves=1539 avgfilt=0.0 nodes=0 nsol=0
+M#3 pivot=0 npivot=2 halves=1938 avgfilt=21.6 nodes=164 nsol=72
+M#4 pivot=0 npivot=2 halves=1938 avgfilt=21.6 nodes=164 nsol=72
+END total=144
+PG(2,5)
+M#0 pivot=0 npivot=1 halves=324 avgfilt=71.0 nodes=176815 nsol=118098
+END total=118098

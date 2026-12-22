@@ -1,0 +1,80 @@
+n = 34, v = n^2+n+1 = 1191 = 3 * 397, n+1 = 35 = 5*7, n-1 = 33 = 3*11
+
+Lemma 2.2 (types of collineations of prime order p, before Lander's lemma):
+  p =   3: v mod p =  0, (n+1) mod p =  2: no fixed point (f = 0); subplane of order 4 (f = 21); antiflag, k = 2 (f = 3); antiflag, k = 5 (f = 6); antiflag, k = 8 (f = 9); antiflag, k = 11 (f = 12); antiflag, k = 14 (f = 15); antiflag, k = 17 (f = 18); antiflag, k = 20 (f = 21); antiflag, k = 23 (f = 24); antiflag, k = 26 (f = 27); antiflag, k = 29 (f = 30); antiflag, k = 32 (f = 33); antiflag, k = 35 (f = 36)
+  p =   5: v mod p =  1, (n+1) mod p =  0: subplane of order 4 (f = 21); antiflag, k = 0 (f = 1)
+  p =   7: v mod p =  1, (n+1) mod p =  0: antiflag, k = 0 (f = 1)
+  p =  11: v mod p =  3, (n+1) mod p =  2: antiflag, k = 2 (f = 3); antiflag, k = 13 (f = 14); antiflag, k = 24 (f = 25); antiflag, k = 35 (f = 36)
+  p =  13: v mod p =  8, (n+1) mod p =  9: none
+  p =  17: v mod p =  1, (n+1) mod p =  1: flag, k = 1 (f = 1); flag, k = 18 (f = 18); flag, k = 35 (f = 35)
+  p =  19: v mod p = 13, (n+1) mod p = 16: none
+  p =  23: v mod p = 18, (n+1) mod p = 12: none
+  p =  29: v mod p =  2, (n+1) mod p =  6: subplane of order 5 (f = 31)
+  p =  31: v mod p = 13, (n+1) mod p =  4: subplane of order 3 (f = 13)
+  p = 397: v mod p =  0, (n+1) mod p = 35: no fixed point (f = 0)
+  (every prime p > 35 other than 397 has no type: a fixed line is fixed pointwise and every point is fixed; 397 divides v and has only the type 'no fixed point')
+
+Lemma 2.3 (Lander): v_2(34) = 1 is odd; if ord_q(2) is even, the number of fixed points is odd.
+  q =   3: ord_q(2) =  2 (even), ord_q(17) = 2
+  q =   5: ord_q(2) =  4 (even), ord_q(17) = 4
+  q =   7: ord_q(2) =  3 (odd), ord_q(17) = 6
+  q =  11: ord_q(2) = 10 (even), ord_q(17) = 10
+  q =  13: ord_q(2) = 12 (even), ord_q(17) = 6
+  q =  17: ord_q(2) =  8 (even)
+  q =  19: ord_q(2) = 18 (even), ord_q(17) = 9
+  q =  23: ord_q(2) = 11 (odd), ord_q(17) = 22
+  q =  29: ord_q(2) = 28 (even), ord_q(17) = 4
+  q =  31: ord_q(2) =  5 (odd), ord_q(17) = 30
+  q = 397: ord_q(2) = 44 (even), ord_q(17) = 132
+  p = 3: excluded by Lander: no fixed point (f = 0); antiflag, k = 5 (f = 6); antiflag, k = 11 (f = 12); antiflag, k = 17 (f = 18); antiflag, k = 23 (f = 24); antiflag, k = 29 (f = 30); antiflag, k = 35 (f = 36)
+  p = 11: excluded by Lander: antiflag, k = 13 (f = 14); antiflag, k = 35 (f = 36)
+  p = 17: excluded by Lander: flag, k = 18 (f = 18)
+  p = 397: excluded by Lander: no fixed point (f = 0)
+  homologies of prime order: p | n-1 = 33, f = n+2 = 36 even, ord_3(2) = 2, ord_11(2) = 10 -> excluded
+
+Lemma 3.1 (order 29, subplane of order 5): 31 fixed points/lines;
+  lines missing the subplane: 261 = 9*29; free points on such a line: 4; t != 0: 28 > 4*3 = 12
+  (orbit-matrix form: row sum 4 = 4 but sum of squares n + lambda = 32 > 16)
+
+Lemma 4.1 (abelian r-group fixing a point: |A| <= max product of orbit lengths on the 35 lines through it):
+  r =  3: max = 177147 = 3^11
+  r =  5: max = 78125 = 5^7
+  r =  7: max = 16807 = 7^5
+  r = 11: max = 1331 = 11^3
+  r = 31: max = 31 = 31^1
+  r = 3 without a fixed point: index <= 3 (triangle) or <= 9 (orbit of length <= 9 on the 21 points of PG(2,4)): |A| <= 3^12 or 3^13
+
+Theorem 4.2 (order 17): ord_17(r) for the primes that can divide |K|:
+  ord_17(3) = 16
+  ord_17(5) = 16
+  ord_17(7) = 16
+  ord_17(11) = 16
+  ord_17(31) = 16
+  ord_17(397) = 16
+  so |Z(S)| >= r^16 > the bounds 3^13, 5^7, 7^5, 11^3, 31 (and 397: semiregular, <= 397)
+  1191 mod r: 5: 1, 7: 1, 11: 3, 31: 13
+  2^4 = 16 = -1 mod 17: True; (17-1) odd part = 1
+
+Theorem 5.1 (order 31):
+  |PGL(3,3)| = 5616 = [2, 2, 2, 2, 3, 3, 3, 13]; points off PG(2,3): 1178 = [2, 19, 31]
+  ord_31(3) = 30
+  ord_31(5) = 3
+  ord_31(7) = 15
+  ord_31(11) = 30
+  ord_31(17) = 30
+  |PGammaL(3,4)| = 120960 = [2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 5, 7]; points off PG(2,4): 1170 = [2, 3, 3, 5, 13]
+  f = 0 (mod 3) for all surviving types of order 3: [21, 3, 9, 15, 21, 27, 33]; f - 31m = 1 (mod 3) forces m = 2, f >= 62
+  k with k^3 = 1 (mod 31), k != 1: [5, 25]
+
+Section 6 (Sylow and Hall subgroups):
+  odd-order subgroups of S5 have order 1, 3 or 5 (|S5| = 120; no subgroup of order 15)
+  ord_7(11) = 3; |GL(2,11)| = 13200 (7 does not divide it: True)
+  5^a mod 7 for a = 1,2,3: [5, 4, 6] (never 1, so n_7 = 1 in a {5,7}-group of order 5^a*7)
+  partitions of 35 into parts 1, 5, 25 (a ones, b fives, c 25s): 11 partitions; each has a part 1 or 5
+
+Section 7 (the group Z31 x| Z3):
+  c = number of tau-invariant free point orbits: c = 1 (mod 3), f = c + 2 odd, k = c + 1 in {2,8,...,32}: [1, 7, 13, 19, 25]
+  orbit matrix of the free orbits: 25 x 25, row sums 22, A A^T = 34 I + 18 J: 22^2 = 34 + 18*25: True
+  entries: e(e-1) <= 52 - 22 = 30, so e <= 6
+  q = (25 - c)/3: [(1, 8), (7, 6), (13, 4), (19, 2), (25, 0)]; q is even in every case (2 and 17 are inert in Z[w], so q odd would be excluded by det B det B* = 34^q)
+done

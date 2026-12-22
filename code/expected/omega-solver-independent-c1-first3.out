@@ -1,0 +1,4 @@
+RESULT M#0 solutions=0 fullcheck_ok=0 nodes: 107 107 16826 0 0 0 0 0 0 ops=285230381 time=59.5s
+RESULT M#1 solutions=0 fullcheck_ok=0 nodes: 107 107 19076 0 0 0 0 0 0 ops=292914364 time=24.9s
+RESULT M#2 solutions=0 fullcheck_ok=0 nodes: 89 89 18069 0 0 0 0 0 0 ops=217808919 time=9.8s
+SUMMARY done=3 with_solutions=0 total_solutions=0 time=94.3s

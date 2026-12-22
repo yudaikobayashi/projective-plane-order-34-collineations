@@ -1,0 +1,21 @@
+V=13 r=4 n=3 lam=1 c=1 q=4 maxe=1 sb=0 split=-1/1/0
+RESULT COMPLETE orbitmatrices=192 solutions=419904 nodes1=10838 nodes2=4895328 time=2.91s
+ROWS COMPLETED: 4 28 96 192 192
+V=13 r=4 n=3 lam=1 c=1 q=4 maxe=1 sb=1 split=-1/1/0
+RESULT COMPLETE orbitmatrices=12 solutions=1944 nodes1=514 nodes2=21582 time=0.13s
+ROWS COMPLETED: 1 2 6 12 12
+CLOSURE: group size 1944, found 1944, union of orbits = 419904
+V=7 r=10 n=16 lam=12 c=4 q=1 maxe=4 sb=0 split=-1/1/0
+RESULT COMPLETE orbitmatrices=8 solutions=24 nodes1=966 nodes2=120 time=0.00s
+ROWS COMPLETED: 6 7 8 9 8
+V=7 r=10 n=16 lam=12 c=4 q=1 maxe=4 sb=1 split=-1/1/0
+RESULT COMPLETE orbitmatrices=6 solutions=18 nodes1=648 nodes2=90 time=0.00s
+ROWS COMPLETED: 4 5 6 7 6
+CLOSURE: group size 72, found 18, union of orbits = 24
+V=7 r=10 n=16 lam=12 c=7 q=0 maxe=4 sb=0 split=-1/1/0
+RESULT COMPLETE orbitmatrices=240 solutions=240 nodes1=47452 nodes2=0 time=0.00s
+ROWS COMPLETED: 20 120 240 240 240 240 240
+V=7 r=10 n=16 lam=12 c=7 q=0 maxe=4 sb=1 split=-1/1/0
+RESULT COMPLETE orbitmatrices=1 solutions=1 nodes1=206 nodes2=0 time=0.00s
+ROWS COMPLETED: 1 1 1 1 1 1 1
+CLOSURE: group size 5040, found 1, union of orbits = 240

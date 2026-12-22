@@ -1,0 +1,4 @@
+END nsol=0 nM=1 nB=0 prefixes=0 nodesA: 1 1 2 1 2 1
+END nsol=0 nM=8 nB=0 prefixes=0 nodesA: 1 4 28 24 16 8
+END nsol=0 nM=5 nB=0 prefixes=0 nodesA: 1 1 5 20 25 15 10 5
+END nsol=0 nM=1 nB=0 prefixes=0 nodesA: 1 1 2 11 44 55 26 9 2 3 2 1

@@ -1,0 +1,4 @@
+M#0 pivot=2 npivot=58 halves=51213 avgfilt=947.9 nodes=6260 nsol=0
+M#1 pivot=3 npivot=86 halves=46255 avgfilt=957.7 nodes=16000 nsol=0
+M#2 pivot=0 npivot=131 halves=33470 avgfilt=734.1 nodes=19072 nsol=0
+END total=0
