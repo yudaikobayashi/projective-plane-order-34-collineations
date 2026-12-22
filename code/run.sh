@@ -1,5 +1,5 @@
 #!/bin/bash
-# Reproduce the computations of the paper (Section 7: the group Z31 x| Z3).
+# Reproduce the computations of the paper (Section 6: the group Z31 x| Z3; Section 8: facts on PGL(3,4)).
 #   bash run.sh          quick part: arithmetic, all positive controls, c = 25, 19, 13, 7 (three methods),
 #                        the list of rational parts for c = 1 (two methods), and the omega-part solvers
 #                        on the first three rational parts.          About 15 minutes on one core.
@@ -19,6 +19,9 @@ cd out
 
 echo "== arithmetic of the hand proofs"
 $PY ../arithmetic-checks.py > arithmetic-checks.out
+
+echo "== facts on PGL(3,4) and orders mod d (Section 8)"
+$PY ../pgl34-facts.py > pgl34-facts.out
 
 echo "== decomposition identity (rational part / omega part), 300 random tau-invariant matrices"
 $PY ../decomposition-identity-check.py > decomposition-identity-check.out

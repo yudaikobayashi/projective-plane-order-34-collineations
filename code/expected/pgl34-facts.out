@@ -1,0 +1,31 @@
+d : -1 in <2>, -1 in <17>
+3 True True
+9 True True
+27 True True
+5 True True
+11 True True
+33 True True
+7 False True
+21 False True
+63 False True
+15 False False
+35 False False
+55 False False
+45 False False
+105 False False
+165 False False
+99 True True
+77 False True
+|PGL(3,4)| = 60480
+order 1 fixed pts 21 cycles ((1, 21),) count 1
+order 3 fixed pts 0 cycles ((3, 7),) count 1920
+order 3 fixed pts 3 cycles ((1, 3), (3, 6)) count 2240
+order 3 fixed pts 6 cycles ((1, 6), (3, 5)) count 672
+order 5 fixed pts 1 cycles ((1, 1), (5, 4)) count 8064
+order 7 fixed pts 0 cycles ((7, 3),) count 5760
+orders present: [1, 2, 3, 4, 5, 6, 7, 15, 21]
+|U| = 27 exponent 3: True
+det delta = 1 fixed pts of pi*delta*d^i: [3, 3, 3]  d fixes 3
+det delta = 2 fixed pts of pi*delta*d^i: [0, 0, 0]  d fixes 3
+det delta = 3 fixed pts of pi*delta*d^i: [0, 0, 0]  d fixes 3
+order 5: one fixed pt, one fixed line, non-incident, regular on line: True
