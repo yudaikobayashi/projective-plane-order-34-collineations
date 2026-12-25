@@ -47,7 +47,7 @@ Throughout, $\Pi$ is a projective plane of order $n=34$ and $G=\Aut\Pi$. Then
 \[
 v=n^2+n+1=1191=3\cdot397,\qquad n+1=35=5\cdot7,\qquad n-1=33=3\cdot11,\qquad n=2\cdot17 .
 \]
-Among the orders $n\equiv2\pmod4$, the Bruck--Ryser condition~\cite{BR} is passed by $2,10,18,26,34,\dots$; order $10$ is excluded by computation~\cite{Lam}, and $18$, $26$, $34$ are open; none is known. By Hughes~\cite{HugI,HugT}, a plane of order $n\equiv2\pmod4$, $n>2$, has no collineation of order $2$ (a self-contained proof is Proposition~2.2 of~\cite{2p}); so $|G|$ is odd and $G$ is solvable by the Feit--Thompson theorem~\cite{FT}. We use both facts throughout. We found no paper on collineations of a plane of order $34$ in the literature we could access; the general results that apply are those of Hughes, Lander~\cite{Lan} and~\cite{2p}.
+Among the orders $n\equiv2\pmod4$, the Bruck--Ryser condition~\cite{BR} is passed by $2,10,18,26,34,\dots$; order $10$ is excluded by computation~\cite{Lam}, and $18$, $26$, $34$ are open; none is known. By Hughes~\cite{HugI,HugT}, a plane of order $n\equiv2\pmod4$, $n>2$, has no collineation of order $2$ (a self-contained proof is Proposition~2.2 of~\cite{2p}); so $|G|$ is odd and $G$ is solvable by the Feit--Thompson theorem~\cite{FT}. We use both facts throughout. We did not find a paper on collineations of a plane of order $34$ in the literature we searched; the general results that apply are those of Hughes, Lander~\cite{Lan} and~\cite{2p}.
 
 \begin{theorem}[fixed structures]\label{t:types}
 A collineation of prime order $p$ of $\Pi$ has $p\in\{3,5,7,11,17,31\}$, and its fixed structure is one of the following.
@@ -129,8 +129,8 @@ In words: a symmetry of a hypothetical plane of order $34$ has order built from 
 \toprule
 result & kind of proof and verification\\
 \midrule
-Theorem~\ref{t:types} & by hand (Section~\ref{s:types}). The exclusion of the even numbers of fixed points for $p=3,11,17,397$ is a special case of Lander's theorem~\cite{Lan} (Lemma~3.2 of~\cite{2p}); not new. Uses Theorem~\ref{t:29} for $p=29$. The arithmetic is checked by \code{code/arithmetic-checks.py}. Re-derived independently.\\
-Theorem~\ref{t:persp} & by hand, from Hughes' theorem, Lemma~\ref{l:lander} and~\cite[Corollary~1.2]{2p}.\\
+Theorem~\ref{t:types} & by hand (Section~\ref{s:types}). The exclusion of the even numbers of fixed points for $p=3,11,17,397$ is a special case of Lander's theorem~\cite{Lan} (Lemma~3.2 of~\cite{2p}); not new. For $p=3,11,397$ it already follows from Hughes~\cite[Theorem~3.1]{HugT}. Uses Theorem~\ref{t:29} for $p=29$. The arithmetic is checked by \code{code/arithmetic-checks.py}. Re-derived independently.\\
+Theorem~\ref{t:persp} & by hand, from Hughes' theorem, Lemma~\ref{l:lander} and~\cite[Corollary~1.2]{2p}. A consequence of known results: the homologies are excluded by~\cite[Theorem~3.1]{HugT}, and the elations of order $17$ also by a theorem of Mann~\cite{Mann} with the argument given for $n=10$ in~\cite[Section~4]{HugI}.\\
 Theorem~\ref{t:29} & by hand (a short count). Re-derived independently.\\
 Theorem~\ref{t:17} & by hand; re-derived independently (the check found one omission, the prime $397$, which is filled in the proof). Also a corollary of~\cite[Theorem~1.7, Corollary~1.8]{2p}.\\
 Theorem~\ref{t:31} & by hand; re-derived independently (the check shortened step~3; we use the shorter argument).\\
@@ -533,7 +533,7 @@ If $17$ or $31$ divides $|G|$, Theorem~\ref{t:17} and Corollary~\ref{c:31}. Othe
 
 \emph{Relation to~\cite{2p}.} Theorem~1.7 of~\cite{2p} says: if $\ord_p(2)$ is even and $p\ge5$, every collineation of order $p$ of a plane of order $2p$ is a semi-elation, and a group of order divisible by $p$ is $\langle\sigma\rangle\rtimes T$ with $|T|$ dividing the odd part of $p-1$. For $p=17$ this is Theorem~\ref{t:17}. The proof in~\cite{2p} excludes the primes $r\ne2,p$ in the Fitting subgroup by orbit counting on the fixed line, Bruck's bound and the theorem of Jungnickel--Vedder; our proof for $n=34$ uses instead the bounds of Lemma~\ref{l:abel} and the fact that every possible prime is a primitive root modulo $17$.
 
-\emph{Other literature.} For planes of prime order, Ho~\cite[Theorem~3.3]{Ho85} shows that an element of prime order $p=n$ is an elation or fixes exactly one flag; for orders $pq$ with odd primes $p<q$, Ho~\cite{Ho88} bounds the Sylow subgroups of the collineation group. These do not cover $n=34$. Lander's theorem~\cite{Lan} strengthens a result of Hughes~\cite{HugT}. We found no statement of Theorems~\ref{t:29}, \ref{t:31}, \ref{t:93}, \ref{t:rest} or~\ref{t:aut} in the literature we could access (we could not read Hughes' papers or the book of Dembowski).
+\emph{Other literature.} For planes of prime order, Ho~\cite[Theorem~3.3]{Ho85} shows that an element of prime order $p=n$ is an elation or fixes exactly one flag; for orders $pq$ with odd primes $p<q$, Ho~\cite{Ho88} bounds the Sylow subgroups of the collineation group. These do not cover $n=34$. Lander's theorem~\cite{Lan} strengthens a result of Hughes~\cite{HugT}. We did not find Theorems~\ref{t:29}, \ref{t:31}, \ref{t:93}, \ref{t:rest} or~\ref{t:aut} in the literature we searched. We read both papers of Hughes; we did not consult the papers~\cite{Lan} and~\cite{Ho88} in full text (the latter only through its zbMATH review), nor the whole of Dembowski's book.
 
 \emph{Dependencies.} Hughes~\cite{HugI,HugT} ($|G|$ odd; proved in~\cite[Proposition~2.2]{2p}), Feit--Thompson~\cite{FT}, Bruck~\cite{Bru}, Lander~\cite{Lan} (proved in the needed case in~\cite[Lemma~3.2]{2p}), \cite[Lemma~3.1]{2p} (fixed structure of an element of order $p$ in a plane of order $2p$), \cite[Corollary~1.2]{2p} (no elation of order $p$ in a plane of order $2p$; its proof is a short Hadamard-matrix count), the equality of the numbers of fixed points and fixed lines, the fact that a collineation fixing every line through a point is a perspectivity, the uniqueness of the planes of order $3$ and $4$~\cite{Dem}, the Hermitian condition~\cite[Lemma~2.4]{o15}, the subgroup structure of $\mathrm{PGL}(3,4)$ listed at the start of Section~\ref{s:aut}, and standard group theory (Burnside's normal complement theorem, coprime action, Hall subgroups of solvable groups, Schur--Zassenhaus, Maschke~\cite{Gor}).
 
@@ -552,6 +552,7 @@ If $17$ or $31$ divides $|G|$, Theorem~\ref{t:17} and Corollary~\ref{c:31}. Othe
 \bibitem{subpl} Y.~Kobayashi, Collineations of prime order $n-m$ fixing a subplane of order $m$ in projective planes of order $(m+2)^2+1$, 2026, \url{https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations} (not peer reviewed).
 \bibitem{Lam} C.~W.~H.~Lam, L.~Thiel and S.~Swiercz, The non-existence of finite projective planes of order 10, \emph{Canad. J. Math.} 41 (1989), 1117--1123.
 \bibitem{Lan} E.~S.~Lander, Symmetric designs and self-dual codes, \emph{J. London Math. Soc. (2)} 24 (1981), 193--204.
+\bibitem{Mann} H.~B.~Mann, On orthogonal Latin squares, \emph{Bull. Amer. Math. Soc.} 50 (1944), 249--257.
 \end{thebibliography}
 
 \end{document}
